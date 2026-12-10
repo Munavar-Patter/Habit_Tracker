@@ -1,0 +1,26 @@
+================================================
+HABIT TRACKER REPORT
+Date: 2026-12-02
+================================================
+Read (ID: 1) | Created: 2026-10-03 | Total days: 22 | Last 7 days: 1
+Exercise (ID: 2) | Created: 2026-10-03 | Total days: 39 | Last 7 days: 4
+Meditate (ID: 3) | Created: 2026-10-03 | Total days: 45 | Last 7 days: 6
+Journal (ID: 4) | Created: 2026-10-03 | Total days: 51 | Last 7 days: 6
+Drink water (ID: 5) | Created: 2026-10-03 | Total days: 45 | Last 7 days: 6
+Study Python (ID: 6) | Created: 2026-10-03 | Total days: 32 | Last 7 days: 4
+Walk 10k steps (ID: 7) | Created: 2026-10-03 | Total days: 40 | Last 7 days: 6
+Sleep before 11pm (ID: 8) | Created: 2026-10-03 | Total days: 19 | Last 7 days: 2
+Read 9 (ID: 9) | Created: 2026-10-03 | Total days: 13 | Last 7 days: 1
+Exercise 10 (ID: 10) | Created: 2026-10-03 | Total days: 46 | Last 7 days: 5
+
+LAST 7 DAYS CHART
+Read (1)               #######                                  1
+Exercise (2)           ###########################              4
+Meditate (3)           ######################################## 6
+Journal (4)            ######################################## 6
+Drink water (5)        ######################################## 6
+Study Python (6)       ###########################              4
+Walk 10k steps (7)     ######################################## 6
+Sleep before 11pm (8)  #############                            2
+Read 9 (9)             #######                                  1
+Exercise 10 (10)       #################################        5

@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+habits.json
+habits.csv
+report.txt
+chart.png
+demo_data.json
+_check_*
+_test_int_*
+_test_unit_*
+.vscode/
+.idea/
+.DS_Store
+.venv/
